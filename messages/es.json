@@ -1,0 +1,209 @@
+{
+  "nav": {
+    "inicio": "Inicio",
+    "nosotros": "Nosotros",
+    "areas": "Área de Especialidad",
+    "talent": "Talent Managment",
+    "process": "Process Innovation",
+    "finance": "Finance & Audit",
+    "outsourcing": "Outsourcing",
+    "perfiles": "Perfiles",
+    "university": "Adwise University",
+    "contacto": "Contacto"
+  },
+  "language": {
+    "label": "Idioma",
+    "es": "ES",
+    "en": "EN"
+  },
+  "footer": {
+    "copyright": "© {year} Adwise Corporate Advisory"
+  },
+  "home": {
+    "heroTitle": "Adwise Corporate Advisory",
+    "heroText": "Consultoría especializada en Educación, Gestión del Capital Humano, Innovación, Desarrollo Organizacional, Gestión del Cambio, Tercerización y Programas para el Desarrollo del Talento",
+    "moreInfo": "más información ⭢",
+    "projectsTitle": "Proyectos",
+    "projectsText": "Como empresa de consultoría, nos enfocamos en ofrecer soluciones innovadoras y personalizadas para ayudar a nuestros clientes a alcanzar sus objetivos comerciales. Aquí presentamos algunos de nuestros casos de éxito más destacados.",
+    "seeMore": "ver mas ⭢",
+    "universityTitle": "Adwise University",
+    "universityText": "Adwise University es un Centro de Formación de Alto Nivel Ejecutivo que ofrece una oferta académica enfocada en la implementación exitosa de la Transformación Digital en Gobiernos, Entidades Financieras y Organismos de Cooperación Internacional. Con nosotros obtendrás una formación de alta calidad para liderar el cambio hacia un futuro más digital y eficiente en tu organización."
+  },
+  "areas": {
+    "title": "Áreas De Especialidad",
+    "intro": "Adwise se especializa en diferentes áreas de negocio, entre las que se incluyen la gestión del talento, la innovación de procesos, las finanzas y la auditoría, y el outsourcing. Cada una de estas áreas es importante para el éxito y la competitividad a largo plazo de una empresa.",
+    "cards": [
+      { "title": "Talent Management", "text": "Se enfoca en atraer, desarrollar, motivar y retener a empleados altamente calificados y comprometidos para contribuir al éxito de la empresa." },
+      { "title": "Process Innovation", "text": "Se refiere a la mejora de procesos empresariales para aumentar la eficiencia, productividad y calidad de los productos o servicios ofrecidos." },
+      { "title": "Finance&Audit", "text": "Las finanzas y la auditoría son fundamentales para garantizar la sostenibilidad y salud financiera de la empresa." },
+      { "title": "Outsourcing", "text": "Se utiliza para reducir costos, mejorar la eficiencia y acceder a habilidades especializadas." }
+    ]
+  },
+  "talent": {
+    "hero": "Talent Management",
+    "intro": "Talent Management es el conjunto de prácticas y procesos utilizados por las organizaciones para atraer, desarrollar, motivar y retener a empleados altamente calificados y comprometidos que contribuyan significativamente al éxito de la empresa. Las empresas que implementan una estrategia efectiva de gestión del talento son más propensas a retener y atraer a los mejores talentos, mejorar el rendimiento general y mantenerse competitivas a largo plazo en un mercado cambiante.",
+    "items": [
+      { "title": "Executive Search", "text": "Sistema de reclutamiento basado en competencias e indicadores de gestión" },
+      { "title": "360 Perspective Analysis", "text": "Programa de medición de la satisfacción laboral y de la opinión de públicos interesados para el cambio" },
+      { "title": "Competence Measurement System", "text": "Sistema de evaluación para identificar brechas de competencias de una persona versus el puesto" },
+      { "title": "Leadership Aceleration Program", "text": "Asesoría personalizada en el desarrollo de competencias para mejorar el desempeño" },
+      { "title": "Five Steps For Performance", "text": "Programa de entrenamiento compuesto por cinco niveles de ejecución del método SMART" }
+    ]
+  },
+  "process": {
+    "hero": "Process Innovation",
+    "intro": "Process Innovation, o innovación de procesos, se refiere a la creación o mejora de procesos empresariales para aumentar la eficiencia, productividad y calidad de los productos o servicios ofrecidos. Implica reorganizar tareas, implementar nuevas tecnologías, mejorar la capacitación y eliminar procesos innecesarios para mejorar la satisfacción del cliente, reducir costos y mejorar la adaptabilidad al cambio de mercado. La innovación de procesos es importante para mantener la competitividad y sostenibilidad a largo plazo, mejorar la eficiencia y reducir costos empresariales.",
+    "items": [
+      { "title": "Standar Execution Programs", "text": "Sistema de mejora continua enfocados hacia la estandarización de conformidad con normas internacionales" },
+      { "title": "Project Management Solutions", "text": "Metodología para la planeación, dirección y control de proyectos mediante un sistema de ejecución de conformidad con el PMI" },
+      { "title": "Indicator Model Design", "text": "Diseño e implementación de sistemas de información gerencial para la toma de decisiones" },
+      { "title": "Performance Alignment & Strategy", "text": "Programas de administración del cambio para el alineamiento del desempeño y la estrategia" },
+      { "title": "Savings & Costs Reduction Strategy", "text": "Programa para la generación de rentabilidad mediante la optimización de procesos, reducción de costos y mejora de eficiencias" }
+    ]
+  },
+  "finance": {
+    "hero": "Finance Audit",
+    "intro": "Son áreas esenciales de la gestión empresarial encargadas de la gestión financiera, el control financiero y la evaluación independiente de la situación financiera de una empresa. Las finanzas incluyen la planificación financiera, la gestión de presupuestos y tesorería, la inversión y financiación, y la preparación de informes financieros, mientras que la auditoría se enfoca en la revisión y evaluación independiente de los estados financieros de la empresa. Ambas áreas son fundamentales para garantizar la sostenibilidad y salud financiera de la empresa.",
+    "items": [
+      { "title": "Resources Management Insights", "text": "Servicios integrados en asesoría financiera y contable enfocados en el mejoramiento de la gestión financiera" },
+      { "title": "Audit Best Practices", "text": "Metodologías para la evaluación independiente y sistemática de la información y los procesos financieros y administrativos" },
+      { "title": "Financial Information Management", "text": "Sistemas de integración, consolidación y de la información financiera para múltiples negocios, contables y territoriales" },
+      { "title": "Expertise Delivery Center", "text": "Estrategias para la innovación y optimización de los recursos y procesos comunes, afianzando la efectividad y competitividad operativa" },
+      { "title": "Compliance Analysis Review", "text": "Programas para la evaluación especializada del cumplimiento de disposiciones específicas y la efectividad del sistema de control interno" }
+    ]
+  },
+  "outsourcing": {
+    "hero": "Outsourcing",
+    "intro": "Es la contratación de una empresa externa para realizar tareas o funciones empresariales que normalmente se llevan a cabo dentro de la organización. Se puede aplicar a una amplia gama de áreas, como contabilidad, marketing, soporte técnico y gestión de recursos humanos. Las empresas lo usan para reducir costos, mejorar la eficiencia y acceder a habilidades especializadas. Sin embargo, también puede haber desventajas, como la pérdida de control y la falta de calidad del trabajo. En general, el outsourcing es una práctica empresarial que tiene pros y contras.",
+    "items": [
+      { "title": "Talent Workforce Outsourcing", "text": "Servicios de tercerización de personal, temporal o permanente" },
+      { "title": "Information Tech & Mobile Development", "text": "Desarrollo de aplicaciones tecnológicas de última generación para la productividad" },
+      { "title": "Payroll Management", "text": "Procesamiento administrativo y atención de clientes en nóminas tercerizadas" },
+      { "title": "Smart Process Outsourcing", "text": "Servicios de administración y ejecución de funciones no medulares para el negocio de nuestros clientes" },
+      { "title": "Turn Key Deriverables", "text": "Solución que asegura entregables de paquete completo » end to end» de conformidad con un Acuerdo de Nivel de Servicio" }
+    ]
+  },
+  "university": {
+    "hero": "Adwise University",
+    "soon": "Pronto más información sobre Adwise University"
+  },
+  "nosotros": {
+    "title": "Nosotros",
+    "ceoHeading": "CEO",
+    "ceoParagraphs": [
+      "Max Santamaría Gutiérrez es el CEO y Senior Partner de ADWISE Corporate Advisory para Latinoamérica, con más de 20 años de experiencia en el mercado, es psicólogo graduado de la Universidad de Costa Rica y ha obtenido especializaciones en Negociación, Entrenamiento en Educación para el Desarrollo Humano y Asesoramiento Internacional en Psicología de los Procesos Grupales.",
+      "Ha desarrollado investigaciones en áreas como Artificial Intelligence, Human Resources Scorecard, Desarrollo Corporativo, Transformación Digital, Leadership Awareness, Inteligencia Emocional, Sistemas de Gestión para la Productividad y Programación Neurolingüística en las organizaciones.",
+      "Ha trabajado como consultor en América Latina para empresas de diferentes rubros y clústeres de negocio, incluyendo consumo masivo, petróleo, empaque, agroindustria, servicios, banca, tecnología, construcción, manufactura, exportación, seguridad, trading, ONG´s, desarrollo inmobiliario y muchas otras."
+    ],
+    "infoHeading": "Información de la Empresa",
+    "timelineQuote": "\"Conoce más sobre nuestros proyectos\"",
+    "seeMoreLink": "Ver más",
+    "seeMore": "ver más",
+    "mision": { "title": "Misión", "text": "Proveemos soluciones integrales de asesoría en negocios con enfoque en rentabilidad." },
+    "vision": { "title": "Visión", "text": "Seremos los principales aliados estratégicos de nuestros clientes." },
+    "valoresTitle": "VALORES",
+    "valores": [
+      { "title": "EJECUCIÓN", "items": ["Es hacer que las cosas sucedan.", "Es ir siempre un paso más allá.", "Implica estar enfocados en el cliente.", "Implica ser efectivos.", "Implica estar comprometidos."] },
+      { "title": "EXCELENCIA", "items": ["Es hacer las cosas bien desde la primera vez.", "Implica trabajo en equipo.", "Implica ser eficientes.", "Implica superar las expectativas del cliente.", "Implica estar comprometidos."] },
+      { "title": "RENTABILIDAD", "items": ["Es enfocarse en resultados y no en actividades.", "Es ser efectivos y eficientes.", "Es hacer más con la menor cantidad de recursos.", "Implica estar comprometidos."] },
+      { "title": "TRANSPARENCIA", "items": ["Es ser éticos y leales con nuestros clientes, colaboradores, proveedores, aliados y con nuestra empresa.", "Implica comunicación abierta entre colaboradores.", "Implica estar comprometidos."] },
+      { "title": "CRECIMIENTO PERSONAL", "items": ["Es buscar el crecimiento como personas y como profesionales.", "Es generar un ambiente laboral que permita sentirnos felices y realizados en cada día de trabajo.", "Implica mejorar continuamente las condiciones laborales.", "Implica estar comprometidos."] }
+    ],
+    "rscTitle": "RESPONSABILIDAD SOCIAL CORPORATIVA",
+    "timelineMarkers": [
+      { "year": "2006", "description": "Fundación de Adwise", "dataYear": "2006" },
+      { "year": "2008", "description": "Ampliación de soluciones", "dataYear": "2008" },
+      { "year": "2009", "description": "Transnacionales en Centroamérica y el Caribe", "dataYear": "2009", "descClass": true },
+      { "year": "2010", "description": "Sucursal en Bogotá, Colombia", "dataYear": "2010" },
+      { "year": "2010", "description": "Nuevos consultores y directores", "dataYear": "2010_5" },
+      { "year": "2011", "description": "Marca Adwise", "dataYear": "2011" },
+      { "year": "2013", "description": "Consolidación de unidad de outsourcing", "dataYear": "2013" },
+      { "year": "2015", "description": "Casa Matriz", "dataYear": "2015" }
+    ],
+    "timelineTexts": {
+      "2006": { "h2": "Fundación de Adwise", "h3": "2006", "text": "La firma comenzó en el 2006 con oficinas en Costa Rica y un enfoque en soluciones de capital humano para la región." },
+      "2008": { "h2": "Ampliación de soluciones", "h3": "2008", "text": "En 2008, la empresa comenzó a ofrecer nuevas soluciones en otras áreas de negocio, específicamente en el campo de la optimización de procesos. Abrió sus primeras oficinas fuera de Costa Rica en Panamá y Trinidad y Tobago, se implementó un entrenamiento de alto nivel para el SM JALEEL en Trinidad y Tobago, compartió otras iniciativas de coaching en República Dominicana." },
+      "2009": { "h2": "Transnacionales en Centroamérica y el Caribe", "h3": "2009", "text": "En 2009, la firma se centró en empresas transnacionales en Centroamérica y el Caribe y diseñó la estrategia que llevó a TETRA PAK Centroamérica & Caribe a ganar el premio mundial «Market Region of the Year 2008»." },
+      "2010": { "h2": "Sucursal en Bogotá, Colombia", "h3": "2010", "text": "En 2010, la firma abrió una sucursal en Bogotá, Colombia y se incorporó la división de calidad, desarrollando nuevas soluciones de negocio en cada una de sus áreas de especialización. También comenzó a trabajar con Scotiabank en Panamá y Costa Rica en proyectos de outsourcing y headhunting." },
+      "2010_5": { "h2": "Nuevos consultores y directores", "h3": "2010", "text": "La firma incorporó nuevos consultores y directores en 2010 y logró concluir un proyecto de optimización con ahorros significativos en la cadena de abastecimiento para TETRA PAK en Panamá." },
+      "2011": { "h2": "Marca Adwise", "h3": "2011", "text": "En el 2011, la Firma comienza a operar bajo la marca ADWISE fortaleciendo y diversificando sus soluciones, de conformidad con las necesidades del mercado y expandiendo su presencia física hacia Centroamérica, Suramérica y el Caribe mediante oficinas de representación y un centro de operaciones comerciales en Miami Fl." },
+      "2013": { "h2": "Consolidación de unidad de outsourcing", "h3": "2013", "text": "En el año 2013, ADWISE es adjudicada por Scotiabank Costa Rica para implementar exitosamente un proyecto de Outsourcing administrando más de 60 recursos para el banco y asume proyectos de Planillas Administradas para SCOTIABANK en Panamá y Costa Rica." },
+      "2015": { "h2": "Casa Matriz", "h3": "2015", "text": "A partir del año 2015, se reubica la Casa Matriz de la Firma en Ciudad de Panamá, ubicando su Expertise Delivery Center. En el corto y mediano plazo la firma continuará fortaleciendo y diversificando sus soluciones, de conformidad con las necesidades del mercado y expandiendo su presencia física hacia Centroamérica, Suramérica y el Caribe. Actualmente la Firma cuenta con socios en América Latina, Estados Unidos & España." }
+    }
+  },
+  "perfiles": {
+    "title": "Proyectos",
+    "intro": "Bienvenidos a nuestra sección donde mostramos algunos de nuestros proyectos. Aquí presentamos algunos de nuestros casos de éxito más destacados. Como empresa de consultoría, nos enfocamos en ofrecer soluciones innovadoras y personalizadas para ayudar a nuestros clientes a alcanzar sus objetivos comerciales. Nuestro equipo altamente capacitado está comprometido en brindar resultados excepcionales y satisfacción al cliente.",
+    "clientsTitle": "Clientes",
+    "partnershipTitle": "Partnership",
+    "projects": [
+      { "title": "Proyecto BAC SANJOSE", "items": [{ "text": "Gestionar el reclutamiento y entrenamiento de 100 Ejecutivos Senior de Servicios." }, { "text": "Programa de 3 meses.", "bold": true }] },
+      { "title": "Proyecto PIZZA HUT CR", "items": [{ "text": "Ahorros de $250.000 en el macroproceso de Cadena de Abastecimiento (logística – comercial)." }, { "text": "Programa de 6 meses.", "bold": true }] },
+      { "title": "Proyecto TETRA PAK SOUTHERN CONE", "items": [{ "text": "Transformación de la Estrategia Comercial en proceso de integración de Argentina, Chile & Uruguay." }, { "text": "Programa de 1 año.", "bold": true }] },
+      { "title": "Proyecto KATTAN GROUP", "items": [{ "text": "Estrategia de Alineamiento y Gestión de Capital Humano de para grupo empresarial de 4.000 empleados en Honduras, 2010." }, { "text": "Proyecto de 2 meses.", "bold": true }] },
+      { "title": "Proyecto BANK OF AMERICA", "items": [{ "text": "El liderar la transición estratégica, Costa Rica + Mex 2010." }, { "text": "Programa de 9 meses.", "bold": true }] },
+      { "title": "Proyecto HSBC Panamá", "items": [{ "text": "Rediseño del modelo de gestión del talento, con reorganizaciones (fortalecimiento) del área comercial movilizando más de 80 personas mensualmente." }, { "text": "Programa de 1 año.", "bold": true }] }
+    ]
+  },
+  "contacto": {
+    "hero": "Contacto",
+    "intro": [
+      "¡Gracias por visitar la página de Adwise Corporate Advisory!",
+      "En Adwise Corporate Advisory estamos comprometidos con brindar un excelente servicio al cliente y una asesoría de primera calidad. Si tienes alguna pregunta, inquietud o comentario, no dudes en ponerte en contacto con nosotros.",
+      "Para hacerlo, puedes completar el formulario de contacto que se encuentra en nuestra página web. Simplemente ingresa tu nombre, dirección de correo electrónico y un mensaje detallado, y uno de nuestros expertos en asesoramiento corporativo te responderá lo antes posible.",
+      "También puedes comunicarte con nosotros a través de nuestros números telefónicos."
+    ],
+    "locations": [
+      "San José, Costa Rica",
+      "Ciudad de Panamá, Panamá",
+      "Miami, FL. USA",
+      "+506 8963 4992"
+    ],
+    "closing": "Esperamos tener la oportunidad de trabajar contigo y ayudarte a alcanzar tus objetivos empresariales. ¡Contáctanos hoy mismo!",
+    "form": {
+      "name": "Nombre completo",
+      "company": "Empresa u organización",
+      "email": "Email",
+      "phone": "Teléfono",
+      "country": "País",
+      "subject": "Área de interés",
+      "message": "Mensaje",
+      "optional": "(opcional)",
+      "subjectDefault": "Selecciona una opción",
+      "subjectOptions": {
+        "talent": "Talent Management",
+        "process": "Process Innovation",
+        "finance": "Finance & Audit",
+        "outsourcing": "Outsourcing",
+        "university": "Adwise University",
+        "general": "Consulta general"
+      },
+      "cooldown": "Por seguridad, espera un minuto antes de enviar otro mensaje.",
+      "submit": "Comunicate con nosotros ⭢",
+      "sending": "Enviando…",
+      "successTitle": "¡Tu mensaje ha sido enviado con éxito!",
+      "successDetail": "A continuación, se muestran los detalles del mensaje:",
+      "labelName": "Nombre:",
+      "labelEmail": "Email:",
+      "labelMessage": "Mensaje:",
+      "errorAlert": "Lo sentimos, ha ocurrido un error al enviar tu mensaje. Por favor, inténtalo de nuevo más tarde o contáctanos directamente a través de nuestro correo electrónico ",
+      "validation": {
+        "nameRequired": "El nombre es obligatorio.",
+        "nameMax": "El nombre no debe exceder los 50 caracteres.",
+        "nameMin": "El nombre debe tener al menos 2 caracteres.",
+        "emailRequired": "El correo electrónico es obligatorio.",
+        "emailMax": "El correo electrónico no debe exceder los 254 caracteres.",
+        "emailMin": "El correo electrónico debe tener al menos 5 caracteres.",
+        "emailInvalid": "El correo electrónico no es válido.",
+        "messageRequired": "El mensaje es obligatorio.",
+        "messageMax": "El mensaje no debe exceder los 1000 caracteres.",
+        "messageMin": "El mensaje debe tener al menos 10 caracteres."
+      }
+    }
+  },
+  "gracias": {
+    "title": "¡Gracias por contactarnos!",
+    "text": "Hemos recibido tu mensaje correctamente. En menos de 24 horas uno de nuestros asesores se comunicará contigo.",
+    "back": "Volver al inicio"
+  }
+}

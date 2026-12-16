@@ -1,0 +1,925 @@
+/* ===========================================================================
+   Variables globales
+   =========================================================================== */
+:root {
+  --blue: rgb(29, 53, 96);
+  --white: #ffffff;
+  --black: #000000;
+}
+
+/* ===========================================================================
+   Base (migrado de site.css)
+   =========================================================================== */
+::selection {
+  background-color: #1d3562;
+  color: #ffff;
+}
+::-moz-selection {
+  background-color: #1d3562;
+  color: #ffff;
+}
+
+html {
+  font-size: 14px;
+  position: relative;
+  min-height: 100%;
+}
+
+html.sr .load-hidden {
+  visibility: hidden;
+}
+
+body {
+  padding-top: 125px;
+}
+
+footer {
+  background-color: #ededed;
+}
+
+.text-blue {
+  color: #1d3562 !important;
+}
+
+.bg-primary {
+  background-color: #ededed !important;
+}
+
+/* Botones de marca (migrado de _Layout.cshtml.css) */
+.btn-primary {
+  color: #fff;
+  background-color: #1b6ec2;
+  border-color: #1861ac;
+}
+
+/* ===========================================================================
+   Navbar / Dropdown (migrado de site.css)
+   =========================================================================== */
+.img-logo {
+  max-width: 300px;
+  max-height: 86px;
+}
+
+a.navbar-brand {
+  white-space: normal;
+  text-align: center;
+  word-break: break-all;
+}
+
+.nav-item {
+  position: relative;
+  white-space: nowrap;
+}
+
+.nav-link {
+  width: min-content;
+  border-bottom: transparent 4px solid;
+  text-transform: capitalize;
+  letter-spacing: 1px;
+  font-size: large;
+}
+
+.nav-link:hover {
+  border-bottom: #1d3562 4px solid;
+}
+
+.dropdown {
+  padding-top: 0;
+  display: grid;
+  grid-template-columns: min-content min-content;
+  gap: 1px;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.dropdown-menu li {
+  background-color: #1d3562;
+}
+
+.dropdown-menu {
+  padding: 0;
+  border: none;
+  overflow: hidden;
+  display: block;
+  perspective: 200px;
+  max-height: 0px;
+  flex-direction: column;
+  grid-column: -1 / 1;
+  position: absolute;
+  top: 100%;
+  left: 0;
+  background-color: transparent;
+  width: 100%;
+  transition: all 0.3s;
+}
+
+.dropdown-menu .links-area:hover {
+  background-color: #0b5ed7;
+}
+
+.links-area:hover {
+  background-color: #4e6693;
+}
+
+.svg-arrow {
+  cursor: pointer;
+  fill: #1d3562;
+  height: 15px;
+  width: 15px;
+  transition: transform 0.3s;
+}
+
+.svg-arrow.active {
+  transform: rotate(180deg);
+}
+
+.svg-arrow.active + .dropdown-menu {
+  max-height: 200px;
+}
+
+.dropdown-item {
+  cursor: pointer;
+}
+
+.dropdown-item:hover {
+  background-color: transparent;
+}
+
+/* Icono flotante WhatsApp */
+.fixed-icon {
+  position: fixed;
+  bottom: 30px;
+  left: 30px;
+  width: 60px;
+  height: 60px;
+  z-index: 1000;
+  background-color: #25d366;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.fixed-icon img {
+  width: 100%;
+  height: 100%;
+  border-radius: 50%;
+}
+
+@media (min-width: 992px) {
+  .nav-item {
+    position: relative;
+  }
+  .dropdown {
+    justify-content: space-between;
+  }
+  .dropdown:hover .svg-arrow {
+    transform: rotate(180deg);
+  }
+  .dropdown-menu {
+    overflow: unset;
+    display: none;
+    max-height: 150px;
+    padding: 12px 0 0 0;
+    margin-top: 0;
+    position: absolute;
+    top: 100%;
+    left: 50%;
+    transform: translateX(-50%);
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    width: auto;
+    border: none;
+  }
+  .dropdown-menu li {
+    opacity: 0;
+  }
+  .dropdown:hover .dropdown-menu,
+  .dropdown-menu:hover {
+    display: block;
+  }
+  .dropdown:hover li {
+    animation-duration: 0.4s;
+    animation-fill-mode: forwards;
+    animation-timing-function: cubic-bezier(0.03, 0.76, 0.61, 1.15);
+  }
+  .enter-from-left:hover li {
+    animation-name: enterFromLeft;
+  }
+  .dropdown:hover li:nth-child(2) {
+    animation-delay: 0.1s;
+  }
+  .dropdown:hover li:nth-child(3) {
+    animation-delay: 0.2s;
+  }
+  .dropdown:hover li:nth-child(4) {
+    animation-delay: 0.3s;
+  }
+  .dropdown-menu li:nth-child(1) ::before {
+    content: "";
+    position: absolute;
+    top: -10px;
+    left: 50%;
+    transform: translateX(-50%);
+    border-width: 0 8px 8px 8px;
+    border-style: solid;
+    border-color: transparent transparent #1d3562 transparent;
+  }
+}
+
+@media (max-width: 1020px) {
+  .nav-link {
+    letter-spacing: 0.5px;
+  }
+}
+
+@media (min-width: 768px) {
+  html {
+    font-size: 16px;
+  }
+}
+
+@media (max-width: 1087px) {
+  .nav-link {
+    font-size: medium;
+  }
+}
+
+@media (max-width: 426px) {
+  .img-logo {
+    max-width: 200px;
+    max-height: 55px;
+  }
+}
+
+@keyframes enterFromLeft {
+  0% {
+    display: block;
+    opacity: 0;
+    transform: translateX(-200%);
+  }
+  100% {
+    display: block;
+    opacity: 1;
+    transform: translateX(0);
+  }
+}
+
+/* ===========================================================================
+   Selector de idioma
+   =========================================================================== */
+.lang-switcher {
+  display: inline-flex;
+  align-items: center;
+  gap: 2px;
+}
+.lang-switcher-group {
+  display: inline-flex;
+  align-items: center;
+}
+.lang-btn {
+  background: transparent;
+  border: none;
+  color: #1d3562;
+  font-weight: 600;
+  letter-spacing: 1px;
+  padding: 2px 6px;
+  cursor: pointer;
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  opacity: 0.55;
+  transition: opacity 0.2s;
+}
+.lang-btn.active {
+  opacity: 1;
+  text-decoration: underline;
+  text-underline-offset: 4px;
+}
+.lang-btn:hover {
+  opacity: 1;
+  background: transparent !important;
+}
+.lang-flag {
+  font-size: 1.1rem;
+  line-height: 1;
+}
+.lang-sep {
+  color: #1d3562;
+  opacity: 0.4;
+}
+
+/* ===========================================================================
+   Hero / img-container base
+   =========================================================================== */
+.img-container {
+  background-size: cover;
+  background-repeat: no-repeat;
+}
+.img-container h1 {
+  font-weight: 500;
+}
+.text-header {
+  z-index: 2;
+}
+
+/* En móvil/tablet desactivamos el parallax (background-attachment: fixed)
+   porque provoca saltos y repintados costosos al hacer scroll. */
+@media (max-width: 992px) {
+  .img-container {
+    background-attachment: scroll !important;
+  }
+}
+
+/* Boton de marca (Index / general) */
+.button-adwise {
+  background-color: #1d3562;
+  padding: 10px 21px;
+  border: none;
+  letter-spacing: 1px;
+}
+
+/* ===========================================================================
+   Pagina: Index
+   =========================================================================== */
+.page-index .img-container {
+  background-position: center;
+  height: 600px;
+  background-image: url("/Images/IndexFondo.jpg");
+  background-attachment: fixed;
+}
+.page-index .img-container h1 {
+  font-size: 56px;
+  font-weight: 500;
+}
+.page-index .img-container p {
+  max-width: 750px;
+  letter-spacing: 1px;
+}
+
+/* ===========================================================================
+   Pagina: Areas de Especialidad
+   =========================================================================== */
+.page-areas .img-container {
+  background-position: center;
+  height: 430px;
+  font-size: 45px;
+}
+.page-areas .img-container1 {
+  background-image: url("/Images/lerone-pieters-NiGih6G7nlM-unsplash-1.jpg");
+  background-attachment: fixed;
+}
+.page-areas .img-container2 {
+  background-image: url("/Images/img-talent-managment.jpg");
+}
+.page-areas .img-container3 {
+  background-image: url("/Images/img-process-inovation.webp");
+}
+.page-areas .img-container4 {
+  background-image: url("/Images/img-Finance-Audit.webp");
+}
+.page-areas .img-container5 {
+  background-image: url("/Images/Outsourcing.webp");
+}
+.page-areas .box-text {
+  border: solid 1px #1d3562;
+  padding: 48px 32px;
+}
+.page-areas .box-text p {
+  font-size: 21px !important;
+}
+.page-areas .link {
+  text-decoration: underline;
+  color: white;
+}
+.page-areas .link:hover {
+  color: #1d3562;
+}
+
+/* ===========================================================================
+   Pagina: Adwise University
+   =========================================================================== */
+.page-adwise .img-container {
+  background-position: bottom;
+  height: 430px;
+  font-size: 45px;
+  background-image: url("/Images/AdwiseUniversityFondo.jpg");
+  background-attachment: fixed;
+}
+.page-adwise h2 {
+  font-size: 45px !important;
+  letter-spacing: 1px;
+}
+
+/* ===========================================================================
+   Pagina: Talent Management
+   =========================================================================== */
+.page-talent .img-container {
+  background-position: bottom;
+  height: 430px;
+  font-size: 45px;
+  background-image: url("/Images/TalentManagmentFondo.jpg");
+  background-attachment: fixed;
+}
+
+/* ===========================================================================
+   Pagina: Process Innovation
+   =========================================================================== */
+.page-process .img-container {
+  background-position: bottom;
+  background-position-y: 50%;
+  height: 430px;
+  font-size: 45px;
+  background-image: url("/Images/ContactoFondo.jpg");
+  background-attachment: fixed;
+}
+
+/* ===========================================================================
+   Pagina: Finance & Audit
+   =========================================================================== */
+.page-finance .img-container {
+  background-image: url("/Images/outsourcingFondo.jpg");
+  background-attachment: fixed;
+  background-repeat: no-repeat;
+  background-size: cover;
+  background-position: 50% 50%;
+  width: auto;
+  height: 50vh;
+  margin-top: 0;
+  justify-content: center;
+  align-items: center;
+  display: flex;
+}
+.page-finance .imgFinance {
+  width: 100%;
+  height: 300px;
+  justify-content: center;
+  align-items: center;
+  display: flex;
+}
+
+/* ===========================================================================
+   Pagina: Outsourcing
+   =========================================================================== */
+.page-outsourcing .img-container {
+  background-position: bottom;
+  height: 430px;
+  font-size: 45px;
+  background-image: url("/Images/outsourcingFondo.jpg");
+  background-attachment: fixed;
+}
+.page-outsourcing .imgOut {
+  width: 100%;
+  height: 300px;
+  justify-content: center;
+  align-items: center;
+  display: flex;
+}
+
+/* ===========================================================================
+   Pagina: Contacto
+   =========================================================================== */
+.page-contacto .img-container {
+  background-position: bottom;
+  height: 430px;
+  font-size: 45px;
+  background-image: url("/Images/ContactoFondo.jpg");
+  background-attachment: fixed;
+}
+.page-contacto .input-adwise {
+  border: 2px solid #1d3562;
+  padding: 16px 21px;
+}
+.page-contacto .text-form {
+  text-transform: uppercase;
+  color: #1d3562;
+  letter-spacing: 1px;
+}
+.page-contacto .button-adwise {
+  background-color: #1d3562;
+  padding: 21px;
+  border: none;
+}
+
+/* ===========================================================================
+   Pagina: Nosotros (migrado de nosotros.css)
+   =========================================================================== */
+.backgroundBlue {
+  background-color: var(--blue);
+}
+.colorBlue {
+  color: var(--blue);
+}
+.ulList {
+  border-left: 2px solid var(--blue);
+  border-bottom: 2px solid var(--blue);
+  border-right: 2px solid var(--blue);
+  list-style-type: none;
+}
+.ulList li {
+  padding: 5px;
+}
+.buttonBorder {
+  border: 2px solid var(--blue);
+}
+.buttonBorder:hover {
+  background-color: #c9ced7 !important;
+}
+.imageTriangle {
+  height: 20px;
+}
+
+.page-nosotros .divContainer {
+  display: flex;
+  width: 100%;
+  justify-content: start;
+  align-items: center;
+}
+.page-nosotros .divPhoto {
+  margin: 10px;
+  width: 50%;
+}
+.page-nosotros .divPhoto img {
+  width: 100%;
+}
+.page-nosotros .divContaienrText {
+  background-color: white;
+  width: 70%;
+  height: 70%;
+  padding: 5%;
+  margin-left: -10%;
+  margin-right: 20px;
+}
+.page-nosotros .backgroundInfo {
+  background-image: linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5)),
+    url("/Images/information Image Nosotros.png");
+  height: 100vh;
+  background-position: center;
+  background-size: cover;
+  opacity: 3;
+}
+.page-nosotros .imageMisiones {
+  background-size: cover;
+  background-position: center;
+  width: 100%;
+}
+.page-nosotros .imageVision {
+  background-size: cover;
+  background-position: center;
+  width: 100%;
+}
+.page-nosotros .divMisionText {
+  padding-left: 15px;
+}
+.page-nosotros .divImageMision {
+  padding-left: 15px;
+}
+.page-nosotros .divVisionText {
+  padding-left: 15px;
+}
+
+@keyframes fadeIn {
+  0% {
+    opacity: 0;
+  }
+  100% {
+    opacity: 1;
+  }
+}
+.textAppear {
+  animation: fadeIn 4s ease-out;
+}
+
+.page-nosotros .timeline-container {
+  display: flex;
+  text-align: center;
+  height: 80vh;
+  width: 90vw;
+  justify-content: space-around;
+  align-items: center;
+  margin: auto;
+}
+.page-nosotros .timeline {
+  position: relative;
+  height: 2px;
+  width: 100%;
+  justify-content: space-around;
+  border-top: 2px solid #333;
+  display: grid;
+  grid-template-columns: repeat(8, 1fr);
+}
+.page-nosotros .desc {
+  width: 400px;
+}
+.page-nosotros .year-marker {
+  position: relative;
+  text-align: center;
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  transition: transform 0.3s ease;
+}
+.page-nosotros .year-marker .circle {
+  width: 20px;
+  height: 20px;
+  background-color: #333;
+  border-radius: 50%;
+  transform: translateY(-50%);
+}
+.page-nosotros .year-marker.up .circle::before {
+  content: "";
+  position: absolute;
+  top: -50px;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 2px;
+  height: 50px;
+  background-color: #333;
+}
+.page-nosotros .year-marker.down .circle::after {
+  content: "";
+  position: absolute;
+  top: 5px;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 2px;
+  height: 50px;
+  background-color: #333;
+}
+.page-nosotros .year-marker.up .description {
+  display: flex;
+  justify-content: center;
+  align-items: start;
+  text-align: center;
+  height: auto;
+}
+.page-nosotros .year-marker-content {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  position: absolute;
+}
+.page-nosotros .up > .year-marker-content {
+  top: -900%;
+}
+.page-nosotros .down > .year-marker-content {
+  top: 300%;
+}
+.page-nosotros .circle {
+  width: 20px;
+  height: 20px;
+  background-color: #333;
+  border-radius: 50%;
+}
+.page-nosotros .year {
+  display: block;
+  font-weight: bold;
+  color: var(--blue);
+  width: 100%;
+}
+.page-nosotros .description {
+  display: block !important;
+  width: 100%;
+}
+.page-nosotros .see-more {
+  color: #3b78e5;
+  cursor: pointer;
+  border: none;
+  text-decoration: underline;
+  background-color: transparent;
+}
+.page-nosotros .display-text {
+  display: none;
+  padding: 20px;
+  font-size: 18px;
+  color: #333;
+  width: 90%;
+  background-color: var(--white);
+  text-align: justify;
+  border-radius: 15px;
+}
+.page-nosotros .display-text h2 {
+  font-size: 24px;
+  margin-bottom: 10px;
+  color: var(--blue);
+  font-weight: bold;
+}
+.page-nosotros .display-text h3 {
+  font-size: 20px;
+  margin-bottom: 10px;
+  color: var(--black);
+}
+.page-nosotros .display-text p {
+  font-size: 16px;
+  margin-bottom: 10px;
+  color: var(--black);
+}
+.page-nosotros .left-arrow-button,
+.page-nosotros .right-arrow-button {
+  border: none;
+  cursor: pointer;
+  background-color: transparent;
+}
+.page-nosotros .left-arrow-button > .svg-arrow,
+.page-nosotros .right-arrow-button > .svg-arrow {
+  cursor: inherit;
+}
+.page-nosotros .left-arrow-button {
+  transform: rotate(90deg);
+}
+.page-nosotros .right-arrow-button {
+  transform: rotate(-90deg);
+}
+
+@media (min-width: 992px) {
+  .page-nosotros .year-marker-content {
+    width: 180%;
+  }
+  .page-nosotros .left-arrow-button,
+  .page-nosotros .right-arrow-button {
+    cursor: not-allowed !important;
+  }
+}
+
+@media (max-width: 550px) {
+  .page-nosotros .description {
+    display: flex;
+    flex-wrap: wrap;
+    font-size: 11px;
+  }
+}
+
+@media (max-width: 992px) {
+  .page-nosotros .timeline {
+    grid-template-columns: repeat(8, 40vw);
+    overflow-x: clip;
+  }
+  .page-nosotros .year-marker-content {
+    width: 60%;
+  }
+  .page-nosotros .move-to-0 {
+    transform: translateX(0);
+  }
+  .page-nosotros .move-to-100 {
+    transform: translateX(-100%);
+  }
+  .page-nosotros .move-to-200 {
+    transform: translateX(-200%);
+  }
+  .page-nosotros .move-to-300 {
+    transform: translateX(-300%);
+  }
+  .page-nosotros .move-to-400 {
+    transform: translateX(-400%);
+  }
+  .page-nosotros .move-to-500 {
+    transform: translateX(-500%);
+  }
+  .page-nosotros .move-to-600 {
+    transform: translateX(-600%);
+  }
+  .page-nosotros .move-to-700 {
+    transform: translateX(-700%);
+  }
+  .page-nosotros .move-to-800 {
+    transform: translateX(-800%);
+  }
+}
+
+@media (max-width: 600px) {
+  .page-nosotros .divContainer {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+  }
+  .page-nosotros .divPhoto {
+    width: 100%;
+  }
+  .page-nosotros .backgroundInfo h2 {
+    font-size: 3rem;
+    text-align: center;
+  }
+  .page-nosotros .divContaienrText {
+    margin-right: 0;
+    margin-bottom: 5%;
+    margin-left: 0px;
+    width: 100%;
+  }
+  .page-nosotros .divProyectosText h2 {
+    width: 100% !important;
+  }
+  .page-nosotros .divProyectosText a {
+    width: 70% !important;
+  }
+  .page-nosotros .divCointainerMision {
+    display: flex;
+    flex-direction: column-reverse;
+    justify-content: center;
+    align-items: center;
+  }
+  .page-nosotros .divMisionText {
+    width: 100% !important;
+    text-align: center;
+  }
+  .page-nosotros .divMisionText h2 {
+    width: 100% !important;
+    text-align: center;
+  }
+  .page-nosotros .divImageMision {
+    padding-left: 17px !important;
+  }
+  .page-nosotros .divCointainerVision {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: start;
+  }
+  .page-nosotros .divVisionImage {
+    width: 100% !important;
+  }
+  .page-nosotros .divVisionText {
+    padding-left: 17px;
+    width: 100% !important;
+  }
+  .page-nosotros .divButtonList {
+    width: 100% !important;
+    padding: 10px;
+  }
+}
+
+/* ===========================================================================
+   Pagina: Perfiles (migrado de perfiles.css)
+   =========================================================================== */
+.page-perfiles {
+  background-color: #c9c9c9;
+}
+.page-perfiles .backgroundProyecto {
+  background-image: linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5)),
+    url("/Perfiles Images/bookPerfiles.jpeg");
+  height: 50vh;
+  background-position: 100% 20%;
+  background-size: cover;
+  opacity: 3;
+}
+.page-perfiles .sectionClients,
+.page-perfiles .sectionPartners {
+  height: 50vh;
+}
+.page-perfiles .sliderContainer {
+  height: auto;
+  width: 80%;
+  overflow: hidden;
+  position: relative;
+}
+.page-perfiles .sliderContainer .moveClients {
+  display: flex;
+}
+.page-perfiles .sliderContainer .move {
+  display: flex;
+}
+.page-perfiles .sliderContainer .box {
+  height: auto;
+  width: auto;
+  flex: 0 0 40%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.page-perfiles .sliderContainer .client-box {
+  height: auto;
+  width: auto;
+  flex: 0 0 20%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.page-perfiles .partnershipLogo {
+  width: 50%;
+  margin: 20px;
+}
+.page-perfiles .client-logo {
+  width: 50%;
+  margin: 20px;
+}
+
+@media (max-width: 600px) {
+  .page-perfiles .divTextPerfil {
+    width: 100% !important;
+  }
+  .page-perfiles .divButtonPerfil {
+    width: 100% !important;
+  }
+  .page-perfiles .sectionClients {
+    height: 30vh;
+  }
+  .page-perfiles .sectionPartners {
+    height: 30vh;
+  }
+  .page-perfiles .backgroundProyecto {
+    background-position: center;
+    background-size: cover;
+  }
+}

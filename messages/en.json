@@ -1,0 +1,209 @@
+{
+  "nav": {
+    "inicio": "Home",
+    "nosotros": "About Us",
+    "areas": "Areas of Expertise",
+    "talent": "Talent Management",
+    "process": "Process Innovation",
+    "finance": "Finance & Audit",
+    "outsourcing": "Outsourcing",
+    "perfiles": "Profiles",
+    "university": "Adwise University",
+    "contacto": "Contact"
+  },
+  "language": {
+    "label": "Language",
+    "es": "ES",
+    "en": "EN"
+  },
+  "footer": {
+    "copyright": "© {year} Adwise Corporate Advisory"
+  },
+  "home": {
+    "heroTitle": "Adwise Corporate Advisory",
+    "heroText": "Specialized consulting in Education, Human Capital Management, Innovation, Organizational Development, Change Management, Outsourcing and Talent Development Programs",
+    "moreInfo": "more information ⭢",
+    "projectsTitle": "Projects",
+    "projectsText": "As a consulting firm, we focus on delivering innovative, tailored solutions to help our clients achieve their business goals. Here we present some of our most outstanding success stories.",
+    "seeMore": "see more ⭢",
+    "universityTitle": "Adwise University",
+    "universityText": "Adwise University is a High-Level Executive Training Center offering an academic program focused on the successful implementation of Digital Transformation in Governments, Financial Institutions and International Cooperation Organizations. With us you will gain high-quality training to lead the change toward a more digital and efficient future in your organization."
+  },
+  "areas": {
+    "title": "Areas of Expertise",
+    "intro": "Adwise specializes in several business areas, including talent management, process innovation, finance and audit, and outsourcing. Each of these areas is important for a company's long-term success and competitiveness.",
+    "cards": [
+      { "title": "Talent Management", "text": "Focused on attracting, developing, motivating and retaining highly qualified and committed employees to contribute to the company's success." },
+      { "title": "Process Innovation", "text": "Refers to improving business processes to increase the efficiency, productivity and quality of the products or services offered." },
+      { "title": "Finance & Audit", "text": "Finance and audit are fundamental to ensuring the company's sustainability and financial health." },
+      { "title": "Outsourcing", "text": "Used to reduce costs, improve efficiency and access specialized skills." }
+    ]
+  },
+  "talent": {
+    "hero": "Talent Management",
+    "intro": "Talent Management is the set of practices and processes organizations use to attract, develop, motivate and retain highly qualified and committed employees who contribute significantly to the company's success. Companies that implement an effective talent management strategy are more likely to retain and attract top talent, improve overall performance and remain competitive over the long term in a changing market.",
+    "items": [
+      { "title": "Executive Search", "text": "Recruitment system based on competencies and management indicators" },
+      { "title": "360 Perspective Analysis", "text": "Program for measuring job satisfaction and the opinion of stakeholders for change" },
+      { "title": "Competence Measurement System", "text": "Assessment system to identify competency gaps between a person and the role" },
+      { "title": "Leadership Aceleration Program", "text": "Personalized advisory on competency development to improve performance" },
+      { "title": "Five Steps For Performance", "text": "Training program made up of five levels of execution of the SMART method" }
+    ]
+  },
+  "process": {
+    "hero": "Process Innovation",
+    "intro": "Process Innovation refers to creating or improving business processes to increase the efficiency, productivity and quality of the products or services offered. It involves reorganizing tasks, implementing new technologies, improving training and eliminating unnecessary processes to enhance customer satisfaction, reduce costs and improve adaptability to market change. Process innovation is important to maintain long-term competitiveness and sustainability, improve efficiency and reduce business costs.",
+    "items": [
+      { "title": "Standar Execution Programs", "text": "Continuous improvement system focused on standardization in accordance with international standards" },
+      { "title": "Project Management Solutions", "text": "Methodology for planning, directing and controlling projects through an execution system in accordance with the PMI" },
+      { "title": "Indicator Model Design", "text": "Design and implementation of management information systems for decision-making" },
+      { "title": "Performance Alignment & Strategy", "text": "Change management programs for aligning performance and strategy" },
+      { "title": "Savings & Costs Reduction Strategy", "text": "Program to generate profitability through process optimization, cost reduction and efficiency improvement" }
+    ]
+  },
+  "finance": {
+    "hero": "Finance Audit",
+    "intro": "These are essential areas of business management responsible for financial management, financial control and the independent assessment of a company's financial position. Finance includes financial planning, budget and treasury management, investment and financing, and the preparation of financial reports, while auditing focuses on the independent review and assessment of the company's financial statements. Both areas are fundamental to ensuring the company's sustainability and financial health.",
+    "items": [
+      { "title": "Resources Management Insights", "text": "Integrated financial and accounting advisory services focused on improving financial management" },
+      { "title": "Audit Best Practices", "text": "Methodologies for the independent and systematic assessment of financial and administrative information and processes" },
+      { "title": "Financial Information Management", "text": "Systems for integrating and consolidating financial information across multiple businesses, accounting entities and territories" },
+      { "title": "Expertise Delivery Center", "text": "Strategies for innovating and optimizing shared resources and processes, strengthening operational effectiveness and competitiveness" },
+      { "title": "Compliance Analysis Review", "text": "Programs for the specialized assessment of compliance with specific provisions and the effectiveness of the internal control system" }
+    ]
+  },
+  "outsourcing": {
+    "hero": "Outsourcing",
+    "intro": "It is the hiring of an external company to perform business tasks or functions that are normally carried out within the organization. It can be applied to a wide range of areas, such as accounting, marketing, technical support and human resource management. Companies use it to reduce costs, improve efficiency and access specialized skills. However, there can also be disadvantages, such as loss of control and lack of work quality. Overall, outsourcing is a business practice that has pros and cons.",
+    "items": [
+      { "title": "Talent Workforce Outsourcing", "text": "Staff outsourcing services, temporary or permanent" },
+      { "title": "Information Tech & Mobile Development", "text": "Development of cutting-edge technology applications for productivity" },
+      { "title": "Payroll Management", "text": "Administrative processing and customer service for outsourced payroll" },
+      { "title": "Smart Process Outsourcing", "text": "Services for managing and executing non-core functions for our clients' business" },
+      { "title": "Turn Key Deriverables", "text": "A solution that ensures full end-to-end package deliverables in accordance with a Service Level Agreement" }
+    ]
+  },
+  "university": {
+    "hero": "Adwise University",
+    "soon": "More information about Adwise University coming soon"
+  },
+  "nosotros": {
+    "title": "About Us",
+    "ceoHeading": "CEO",
+    "ceoParagraphs": [
+      "Max Santamaría Gutiérrez is the CEO and Senior Partner of ADWISE Corporate Advisory for Latin America. With more than 20 years of market experience, he is a psychologist graduated from the University of Costa Rica and has earned specializations in Negotiation, Training in Education for Human Development, and International Advisory in the Psychology of Group Processes.",
+      "He has conducted research in areas such as Artificial Intelligence, Human Resources Scorecard, Corporate Development, Digital Transformation, Leadership Awareness, Emotional Intelligence, Productivity Management Systems and Neurolinguistic Programming in organizations.",
+      "He has worked as a consultant in Latin America for companies across different industries and business clusters, including consumer goods, oil, packaging, agribusiness, services, banking, technology, construction, manufacturing, export, security, trading, NGOs, real estate development and many others."
+    ],
+    "infoHeading": "Company Information",
+    "timelineQuote": "\"Learn more about our projects\"",
+    "seeMoreLink": "See more",
+    "seeMore": "see more",
+    "mision": { "title": "Mission", "text": "We provide comprehensive business advisory solutions with a focus on profitability." },
+    "vision": { "title": "Vision", "text": "We will be our clients' leading strategic partners." },
+    "valoresTitle": "VALUES",
+    "valores": [
+      { "title": "EXECUTION", "items": ["It is making things happen.", "It is always going one step further.", "It means staying focused on the client.", "It means being effective.", "It means being committed."] },
+      { "title": "EXCELLENCE", "items": ["It is doing things right the first time.", "It means teamwork.", "It means being efficient.", "It means exceeding client expectations.", "It means being committed."] },
+      { "title": "PROFITABILITY", "items": ["It is focusing on results, not activities.", "It is being effective and efficient.", "It is doing more with fewer resources.", "It means being committed."] },
+      { "title": "TRANSPARENCY", "items": ["It is being ethical and loyal to our clients, employees, suppliers, partners and our company.", "It means open communication among employees.", "It means being committed."] },
+      { "title": "PERSONAL GROWTH", "items": ["It is seeking growth as people and as professionals.", "It is creating a work environment that lets us feel happy and fulfilled every working day.", "It means continuously improving working conditions.", "It means being committed."] }
+    ],
+    "rscTitle": "CORPORATE SOCIAL RESPONSIBILITY",
+    "timelineMarkers": [
+      { "year": "2006", "description": "Founding of Adwise", "dataYear": "2006" },
+      { "year": "2008", "description": "Expansion of solutions", "dataYear": "2008" },
+      { "year": "2009", "description": "Multinationals in Central America and the Caribbean", "dataYear": "2009", "descClass": true },
+      { "year": "2010", "description": "Branch in Bogotá, Colombia", "dataYear": "2010" },
+      { "year": "2010", "description": "New consultants and directors", "dataYear": "2010_5" },
+      { "year": "2011", "description": "Adwise brand", "dataYear": "2011" },
+      { "year": "2013", "description": "Consolidation of the outsourcing unit", "dataYear": "2013" },
+      { "year": "2015", "description": "Headquarters", "dataYear": "2015" }
+    ],
+    "timelineTexts": {
+      "2006": { "h2": "Founding of Adwise", "h3": "2006", "text": "The firm began in 2006 with offices in Costa Rica and a focus on human capital solutions for the region." },
+      "2008": { "h2": "Expansion of solutions", "h3": "2008", "text": "In 2008, the company began offering new solutions in other business areas, specifically in process optimization. It opened its first offices outside Costa Rica in Panama and Trinidad and Tobago, delivered high-level training for SM JALEEL in Trinidad and Tobago, and shared other coaching initiatives in the Dominican Republic." },
+      "2009": { "h2": "Multinationals in Central America and the Caribbean", "h3": "2009", "text": "In 2009, the firm focused on multinational companies in Central America and the Caribbean and designed the strategy that led TETRA PAK Central America & Caribbean to win the global «Market Region of the Year 2008» award." },
+      "2010": { "h2": "Branch in Bogotá, Colombia", "h3": "2010", "text": "In 2010, the firm opened a branch in Bogotá, Colombia and added the quality division, developing new business solutions in each of its areas of expertise. It also began working with Scotiabank in Panama and Costa Rica on outsourcing and headhunting projects." },
+      "2010_5": { "h2": "New consultants and directors", "h3": "2010", "text": "The firm brought on new consultants and directors in 2010 and completed an optimization project with significant savings in the supply chain for TETRA PAK in Panama." },
+      "2011": { "h2": "Adwise brand", "h3": "2011", "text": "In 2011, the firm began operating under the ADWISE brand, strengthening and diversifying its solutions in line with market needs and expanding its physical presence across Central America, South America and the Caribbean through representative offices and a commercial operations center in Miami, FL." },
+      "2013": { "h2": "Consolidation of the outsourcing unit", "h3": "2013", "text": "In 2013, ADWISE was awarded by Scotiabank Costa Rica to successfully implement an outsourcing project managing more than 60 resources for the bank, and took on Managed Payroll projects for SCOTIABANK in Panama and Costa Rica." },
+      "2015": { "h2": "Headquarters", "h3": "2015", "text": "From 2015, the firm's Headquarters relocated to Panama City, housing its Expertise Delivery Center. In the short and medium term, the firm will continue strengthening and diversifying its solutions in line with market needs and expanding its physical presence across Central America, South America and the Caribbean. The firm currently has partners in Latin America, the United States & Spain." }
+    }
+  },
+  "perfiles": {
+    "title": "Projects",
+    "intro": "Welcome to our section where we showcase some of our projects. Here we present some of our most outstanding success stories. As a consulting firm, we focus on delivering innovative, tailored solutions to help our clients achieve their business goals. Our highly skilled team is committed to providing exceptional results and client satisfaction.",
+    "clientsTitle": "Clients",
+    "partnershipTitle": "Partnership",
+    "projects": [
+      { "title": "Proyecto BAC SANJOSE", "items": [{ "text": "Managing the recruitment and training of 100 Senior Service Executives." }, { "text": "3-month program.", "bold": true }] },
+      { "title": "Proyecto PIZZA HUT CR", "items": [{ "text": "Savings of $250,000 in the Supply Chain macroprocess (logistics – commercial)." }, { "text": "6-month program.", "bold": true }] },
+      { "title": "Proyecto TETRA PAK SOUTHERN CONE", "items": [{ "text": "Transformation of the Commercial Strategy in the integration process of Argentina, Chile & Uruguay." }, { "text": "1-year program.", "bold": true }] },
+      { "title": "Proyecto KATTAN GROUP", "items": [{ "text": "Human Capital Alignment and Management Strategy for a 4,000-employee business group in Honduras, 2010." }, { "text": "2-month project.", "bold": true }] },
+      { "title": "Proyecto BANK OF AMERICA", "items": [{ "text": "Leading the strategic transition, Costa Rica + Mexico 2010." }, { "text": "9-month program.", "bold": true }] },
+      { "title": "Proyecto HSBC Panamá", "items": [{ "text": "Redesign of the talent management model, with reorganizations (strengthening) of the commercial area mobilizing more than 80 people monthly." }, { "text": "1-year program.", "bold": true }] }
+    ]
+  },
+  "contacto": {
+    "hero": "Contact",
+    "intro": [
+      "Thank you for visiting the Adwise Corporate Advisory website!",
+      "At Adwise Corporate Advisory we are committed to providing excellent customer service and top-quality advisory. If you have any questions, concerns or comments, don't hesitate to get in touch with us.",
+      "To do so, you can fill out the contact form on our website. Simply enter your name, email address and a detailed message, and one of our corporate advisory experts will respond as soon as possible.",
+      "You can also reach us through our phone numbers."
+    ],
+    "locations": [
+      "San José, Costa Rica",
+      "Panama City, Panama",
+      "Miami, FL. USA",
+      "+506 8963 4992"
+    ],
+    "closing": "We look forward to the opportunity to work with you and help you achieve your business goals. Contact us today!",
+    "form": {
+      "name": "Full name",
+      "company": "Company or organization",
+      "email": "Email",
+      "phone": "Phone",
+      "country": "Country",
+      "subject": "Area of interest",
+      "message": "Message",
+      "optional": "(optional)",
+      "subjectDefault": "Select an option",
+      "subjectOptions": {
+        "talent": "Talent Management",
+        "process": "Process Innovation",
+        "finance": "Finance & Audit",
+        "outsourcing": "Outsourcing",
+        "university": "Adwise University",
+        "general": "General inquiry"
+      },
+      "cooldown": "For security, please wait a minute before sending another message.",
+      "submit": "Get in touch with us ⭢",
+      "sending": "Sending…",
+      "successTitle": "Your message has been sent successfully!",
+      "successDetail": "Below are the details of your message:",
+      "labelName": "Name:",
+      "labelEmail": "Email:",
+      "labelMessage": "Message:",
+      "errorAlert": "Sorry, an error occurred while sending your message. Please try again later or contact us directly at our email ",
+      "validation": {
+        "nameRequired": "Name is required.",
+        "nameMax": "Name must not exceed 50 characters.",
+        "nameMin": "Name must be at least 2 characters.",
+        "emailRequired": "Email is required.",
+        "emailMax": "Email must not exceed 254 characters.",
+        "emailMin": "Email must be at least 5 characters.",
+        "emailInvalid": "The email address is not valid.",
+        "messageRequired": "Message is required.",
+        "messageMax": "Message must not exceed 1000 characters.",
+        "messageMin": "Message must be at least 10 characters."
+      }
+    }
+  },
+  "gracias": {
+    "title": "Thank you for contacting us!",
+    "text": "We have received your message. Within 24 hours one of our advisors will get in touch with you.",
+    "back": "Back to home"
+  }
+}
